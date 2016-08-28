@@ -124,3 +124,17 @@ GOCG=1000
 18:57:45 type:info      message:Result not sent to server because API key is not set
 18:57:45 type:score     success:165370  fail:0  score:35723
 ```
+
+fasthttp + sessionのオンメモリ化 + テンプレートエンジン撲滅
+```
+20:03:42 type:info      message:launch benchmarker
+20:03:42 type:warning   message:Result not sent to server because API key is not set
+20:03:42 type:info      message:init environment
+20:03:48 type:info      message:run benchmark workload: 8
+20:04:48 type:info      message:finish benchmark workload: 8
+20:04:53 type:info      message:check banned ips and locked users report
+20:05:52 type:report    count:banned ips        value:1144
+20:05:52 type:report    count:locked users      value:5703
+20:05:52 type:fail      reason:Missmatch banned IPs     message:Report checking is failed. Do not send score.
+20:05:52 type:score     success:316740  fail:0  score:68419
+```
