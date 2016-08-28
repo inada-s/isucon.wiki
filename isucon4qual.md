@@ -96,3 +96,17 @@ Userのオンメモリ化
 18:45:34 type:info      message:Result not sent to server because API key is not set
 18:45:34 type:score     success:75330   fail:0  score:16272
 ```
+
+GOMAXPROCS=3 and workload 8
+```
+18:49:09 type:info      message:launch benchmarker
+18:49:09 type:warning   message:Result not sent to server because API key is not set
+18:49:09 type:info      message:init environment
+18:49:15 type:info      message:run benchmark workload: 8
+18:50:15 type:info      message:finish benchmark workload: 8
+18:50:20 type:info      message:check banned ips and locked users report
+18:50:53 type:report    count:banned ips        value:514
+18:50:53 type:report    count:locked users      value:3910
+18:50:53 type:info      message:Result not sent to server because API key is not set
+18:50:53 type:score     success:139530  fail:0  score:30143
+```
