@@ -151,3 +151,17 @@ GOGC=off
 20:20:31 type:score     success:330480  fail:0  score:71387
 ```
 あれ、一個前からbannedipバグっている.
+
+login_logにテキトウにindex貼ったら早くなった。
+```
+20:30:22 type:info      message:launch benchmarker
+20:30:22 type:warning   message:Result not sent to server because API key is not set
+20:30:22 type:info      message:init environment
+20:30:28 type:info      message:run benchmark workload: 8
+20:31:29 type:info      message:finish benchmark workload: 8
+20:31:34 type:info      message:check banned ips and locked users report
+20:31:36 type:report    count:banned ips        value:1206
+20:31:36 type:report    count:locked users      value:5857
+20:31:37 type:info      message:Result not sent to server because API key is not set
+20:31:37 type:score     success:325240  fail:0  score:70256
+```
