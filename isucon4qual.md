@@ -26,3 +26,18 @@ go実装に切り替え
 14:50:23 type:info	message:Result not sent to server because API key is not set
 14:50:23 type:score	success:7470	fail:0	score:1614
 ```
+
+プロファイルとったりした
+```
+16:01:22 type:info	message:launch benchmarker
+16:01:22 type:warning	message:Result not sent to server because API key is not set
+16:01:22 type:info	message:init environment
+16:01:30 type:info	message:run benchmark workload: 1
+16:02:30 type:info	message:finish benchmark workload: 1
+16:02:35 type:info	message:check banned ips and locked users report
+16:02:55 type:report	count:banned ips	value:4
+16:02:55 type:report	count:locked users	value:2568
+16:02:55 type:info	message:Result not sent to server because API key is not set
+16:02:55 type:score	success:6790	fail:0	score:1467
+```
+
