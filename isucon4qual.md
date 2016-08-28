@@ -12,3 +12,17 @@
 14:11:52 type:score	success:5730	fail:0	score:1238
 ```
 
+go実装に切り替え
+```
+[isucon@ip-10-0-1-151 ~]$ ./benchmarker bench
+14:48:52 type:info	message:launch benchmarker
+14:48:52 type:warning	message:Result not sent to server because API key is not set
+14:48:52 type:info	message:init environment
+14:48:58 type:info	message:run benchmark workload: 1
+14:49:58 type:info	message:finish benchmark workload: 1
+14:50:03 type:info	message:check banned ips and locked users report
+14:50:23 type:report	count:banned ips	value:9
+14:50:23 type:report	count:locked users	value:2568
+14:50:23 type:info	message:Result not sent to server because API key is not set
+14:50:23 type:score	success:7470	fail:0	score:1614
+```
