@@ -167,9 +167,8 @@ login_logにテキトウにindex貼ったら早くなった。
 ```
 
 http://nihen.hatenablog.com/entry/2014/10/01/092938
-を読んだ。
-jsのリンクを削除
-ありかよこんなの。。
+を読んだ.  
+cssのリンクを削除. ありかよこんなの..
 ```
 20:46:55 type:info      message:launch benchmarker
 20:46:55 type:warning   message:Result not sent to server because API key is not set
