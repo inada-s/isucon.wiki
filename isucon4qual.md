@@ -165,3 +165,20 @@ login_logにテキトウにindex貼ったら早くなった。
 20:31:37 type:info      message:Result not sent to server because API key is not set
 20:31:37 type:score     success:325240  fail:0  score:70256
 ```
+
+http://nihen.hatenablog.com/entry/2014/10/01/092938
+を読んだ。
+jsのリンクを削除
+ありかよこんなの。。
+```
+20:46:55 type:info      message:launch benchmarker
+20:46:55 type:warning   message:Result not sent to server because API key is not set
+20:46:55 type:info      message:init environment
+20:47:01 type:info      message:run benchmark workload: 8
+20:48:01 type:info      message:finish benchmark workload: 8
+20:48:06 type:info      message:check banned ips and locked users report
+20:48:10 type:report    count:banned ips        value:2458
+20:48:10 type:report    count:locked users      value:8603
+20:48:12 type:info      message:Result not sent to server because API key is not set
+20:48:12 type:score     success:236740  fail:0  score:120740
+```
