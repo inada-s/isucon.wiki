@@ -41,3 +41,17 @@ go実装に切り替え
 16:02:55 type:score	success:6790	fail:0	score:1467
 ```
 
+nginxから静的ファイル返す
+```
+16:54:34 type:info	message:launch benchmarker
+16:54:34 type:warning	message:Result not sent to server because API key is not set
+16:54:34 type:info	message:init environment
+16:54:41 type:info	message:run benchmark workload: 1
+16:55:41 type:info	message:finish benchmark workload: 1
+16:55:46 type:info	message:check banned ips and locked users report
+16:56:06 type:report	count:banned ips	value:6
+16:56:06 type:report	count:locked users	value:2574
+16:56:06 type:info	message:Result not sent to server because API key is not set
+16:56:06 type:score	success:7870	fail:0	score:1700
+```
+
