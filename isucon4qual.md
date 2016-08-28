@@ -110,3 +110,17 @@ GOMAXPROCS=3 and workload 8
 18:50:53 type:info      message:Result not sent to server because API key is not set
 18:50:53 type:score     success:139530  fail:0  score:30143
 ```
+
+GOCG=1000
+```
+18:55:59 type:info      message:launch benchmarker
+18:55:59 type:warning   message:Result not sent to server because API key is not set
+18:55:59 type:info      message:init environment
+18:56:04 type:info      message:run benchmark workload: 8
+18:57:04 type:info      message:finish benchmark workload: 8
+18:57:09 type:info      message:check banned ips and locked users report
+18:57:45 type:report    count:banned ips        value:519
+18:57:45 type:report    count:locked users      value:4182
+18:57:45 type:info      message:Result not sent to server because API key is not set
+18:57:45 type:score     success:165370  fail:0  score:35723
+```
