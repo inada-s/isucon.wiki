@@ -138,3 +138,16 @@ fasthttp + sessionのオンメモリ化 + テンプレートエンジン撲滅
 20:05:52 type:fail      reason:Missmatch banned IPs     message:Report checking is failed. Do not send score.
 20:05:52 type:score     success:316740  fail:0  score:68419
 ```
+
+GOGC=off
+```
+20:18:19 type:info      message:launch benchmarker
+20:18:19 type:warning   message:Result not sent to server because API key is not set
+20:18:19 type:info      message:init environment
+20:18:26 type:info      message:run benchmark workload: 8
+^[[B^[[B^[[B20:19:26 type:info  message:finish benchmark workload: 8
+20:19:31 type:info      message:check banned ips and locked users report
+20:20:31 type:fail      reason:Request cancelled because benchmark finished (1min)      message:Report checking is failed. Do not send score.
+20:20:31 type:score     success:330480  fail:0  score:71387
+```
+あれ、一個前からbannedipバグっている.
