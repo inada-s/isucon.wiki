@@ -68,3 +68,17 @@ sysctlの設定
 16:58:49 type:info	message:Result not sent to server because API key is not set
 16:58:49 type:score	success:7900	fail:0	score:1707
 ```
+
+login_logのオンメモリ化
+```
+18:17:13 type:info      message:launch benchmarker
+18:17:13 type:warning   message:Result not sent to server because API key is not set
+18:17:13 type:info      message:init environment
+18:17:18 type:info      message:run benchmark workload: 1
+18:18:18 type:info      message:finish benchmark workload: 1
+18:18:23 type:info      message:check banned ips and locked users report
+18:18:49 type:report    count:banned ips        value:288
+18:18:49 type:report    count:locked users      value:3269
+18:18:49 type:info      message:Result not sent to server because API key is not set
+18:18:49 type:score     success:72600   fail:0  score:15682
+```
