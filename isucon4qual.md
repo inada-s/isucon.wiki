@@ -181,3 +181,19 @@ cssのリンクを削除. ありかよこんなの..
 20:48:12 type:info      message:Result not sent to server because API key is not set
 20:48:12 type:score     success:236740  fail:0  score:120740
 ```
+
+nginxのアクセスログを切る.
+```
+21:12:12 type:info      message:launch benchmarker
+21:12:12 type:warning   message:Result not sent to server because API key is not set
+21:12:12 type:info      message:init environment
+21:12:18 type:info      message:run benchmark workload: 8
+21:13:18 type:info      message:finish benchmark workload: 8
+21:13:23 type:info      message:check banned ips and locked users report
+21:13:28 type:report    count:banned ips        value:2730
+21:13:28 type:report    count:locked users      value:9530
+21:13:30 type:info      message:Result not sent to server because API key is not set
+21:13:30 type:score     success:273956  fail:0  score:139721
+```
+
+一旦おしまい。
