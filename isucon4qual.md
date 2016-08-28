@@ -82,3 +82,17 @@ login_logのオンメモリ化
 18:18:49 type:info      message:Result not sent to server because API key is not set
 18:18:49 type:score     success:72600   fail:0  score:15682
 ```
+
+Userのオンメモリ化
+```
+18:43:57 type:info      message:launch benchmarker
+18:43:57 type:warning   message:Result not sent to server because API key is not set
+18:43:57 type:info      message:init environment
+18:44:03 type:info      message:run benchmark workload: 1
+18:45:03 type:info      message:finish benchmark workload: 1
+18:45:08 type:info      message:check banned ips and locked users report
+18:45:34 type:report    count:banned ips        value:318
+18:45:34 type:report    count:locked users      value:3250
+18:45:34 type:info      message:Result not sent to server because API key is not set
+18:45:34 type:score     success:75330   fail:0  score:16272
+```
